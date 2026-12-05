@@ -1,6 +1,6 @@
 {
   "source": "EQ Timing",
-  "updatedAt": "2026-12-04T05:15:07.016Z",
+  "updatedAt": "2026-12-05T13:23:17.451Z",
   "events": [
     {
       "id": "eq-timing:heim-6-timers-2026:2026-12-05",
@@ -16,11 +16,11 @@
       "registrationUrl": null
     },
     {
-      "id": "eq-timing:vinterkarusellen-romerike-3.løp-sandbekken-skole:2026-12-05",
-      "name": "Vinterkarusellen Romerike 3.løp Sandbekken skole",
+      "id": "eq-timing:vinterkarusellen-romerike-løp-3-sandbekken:2026-12-05",
+      "name": "Vinterkarusellen Romerike Løp 3 Sandbekken",
       "date": "2026-12-05",
       "startTime": null,
-      "location": null,
+      "location": "Sandbekken ungdomsskole",
       "distanceKm": null,
       "elevationGainM": null,
       "raceType": "Motbakkeløp · Nasjonalt stevne",
