@@ -1,33 +1,7 @@
 {
   "source": "EQ Timing",
-  "updatedAt": "2026-12-05T13:23:17.451Z",
+  "updatedAt": "2026-12-06T13:32:48.239Z",
   "events": [
-    {
-      "id": "eq-timing:heim-6-timers-2026:2026-12-05",
-      "name": "Heim 6 timers 2026",
-      "date": "2026-12-05",
-      "startTime": "08:59",
-      "location": "Kyrksæterøra",
-      "distanceKm": null,
-      "elevationGainM": null,
-      "raceType": "Ultraløp · Nasjonalt stevne",
-      "source": "EQ Timing",
-      "sourceUrl": "https://kil.as/34571/2827/36136-2633236.html",
-      "registrationUrl": null
-    },
-    {
-      "id": "eq-timing:vinterkarusellen-romerike-løp-3-sandbekken:2026-12-05",
-      "name": "Vinterkarusellen Romerike Løp 3 Sandbekken",
-      "date": "2026-12-05",
-      "startTime": null,
-      "location": "Sandbekken ungdomsskole",
-      "distanceKm": null,
-      "elevationGainM": null,
-      "raceType": "Motbakkeløp · Nasjonalt stevne",
-      "source": "EQ Timing",
-      "sourceUrl": null,
-      "registrationUrl": null
-    },
     {
       "id": "eq-timing:hvamrunners-60-eller-120-minutter:2026-12-18",
       "name": "Hvamrunners 60 eller 120 minutter",
