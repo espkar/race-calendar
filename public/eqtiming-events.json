@@ -1,6 +1,6 @@
 {
   "source": "EQ Timing",
-  "updatedAt": "2027-01-01T04:21:51.869Z",
+  "updatedAt": "2027-01-02T11:31:03.562Z",
   "events": [
     {
       "id": "eq-timing:stenfjellrunden-2027:2027-02-06",
@@ -703,6 +703,19 @@
       "source": "EQ Timing",
       "sourceUrl": "https://racetracker.no/events/2026/rotvollfjaera-frontyard/",
       "registrationUrl": "https://www.racetracker.one/2027/rotvollfjaera-frontyard-ultra"
+    },
+    {
+      "id": "eq-timing:km-terrengløp-2027---lang-løype:2027-05-26",
+      "name": "KM terrengløp 2027 - lang løype",
+      "date": "2027-05-26",
+      "startTime": null,
+      "location": "Skullerud Idrettsanlegg",
+      "distanceKm": 8,
+      "elevationGainM": null,
+      "raceType": "Terrengløp · Kretsstevne",
+      "source": "EQ Timing",
+      "sourceUrl": "https://www.langrenn.rustad-idrettslag.no/?page_id=214",
+      "registrationUrl": null
     },
     {
       "id": "eq-timing:hurdalsjøen-trail-race-2027:2027-05-29",
@@ -1547,19 +1560,6 @@
       "raceType": "Motbakkeløp · Treningsstevne",
       "source": "EQ Timing",
       "sourceUrl": null,
-      "registrationUrl": null
-    },
-    {
-      "id": "eq-timing:vegabølgen-2027:2027-08-28",
-      "name": "Vegabølgen 2027",
-      "date": "2027-08-28",
-      "startTime": null,
-      "location": "Vega",
-      "distanceKm": null,
-      "elevationGainM": null,
-      "raceType": "Terrengløp · Treningsstevne",
-      "source": "EQ Timing",
-      "sourceUrl": "https://www.ilvega.no/vegabolgen/",
       "registrationUrl": null
     },
     {
